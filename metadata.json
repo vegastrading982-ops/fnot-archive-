@@ -1,0 +1,6 @@
+{
+  "name": "FNOT-Archive | Camera & Editing Department",
+  "description": "Fnote Tsedik (ፍኖተ ጽድቅ) Camera & Editing Department Workspace — Ethiopian Orthodox Tewahedo Church Mezmur Asset Management & Archival Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
